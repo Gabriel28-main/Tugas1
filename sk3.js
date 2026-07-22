@@ -9,9 +9,11 @@ const hero = [
 
 for (let i = 0; i < hero.length; i++) {
     const namaHero = hero[i]
-    if(namaHero[0] === 'F'){
-        console.log(`${hero[i]} Hero Assassin/Tank Favorit`)
-    }else{
-          console.log(`${hero[i]} Hero Biasa`)
+    let julukan
+    if (namaHero[0] === 'F') {
+        julukan = 'Hero Assassin/Tank Favorit'
+    } else {
+        julukan = 'Hero Biasa'
     }
+    console.log(`${hero[i]} -> ${julukan}`)
 }

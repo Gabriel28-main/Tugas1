@@ -4,15 +4,16 @@ let siswaYangTidakLulus = []
 
 for (let i = 0; i < nilai.length; i++) {
     let siswaKe = i + 1
-
+    let status
 
     if (nilai[i] >= 75) {
-        console.log(`Siswa ke ${siswaKe} : ${nilai[i]} -> Lulus`)
+        status = 'Lulus'
         siswaYangLulus.push(nilai[i])
     } else {
-        console.log(`Siswa ke ${i} : ${nilai[i]} -> Tidak Lulus`)
+        status = 'Tidak Lulus'
         siswaYangTidakLulus.push(nilai[i])
     }
+    console.log(`Siswa ke ${siswaKe} : ${nilai[i]} -> ${status}`)
 }
 
 

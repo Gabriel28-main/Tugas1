@@ -7,9 +7,11 @@ const menu = [
 ];
 
 for (let i = 0; i < menu.length; i++) {
+    let kategori
     if(menu[i] > 20000){
-        console.log(`${menu[i]} itu masuk kategori premium`)
+       kategori = 'Premium'
     }else{
-         console.log(`${menu[i]} itu masuk kategori regular`)   
+         kategori = 'Regular'  
     }
+    console.log(`Menu dengan harga ${menu[i].toLocaleString()} adalah menu ${kategori}`)
 }

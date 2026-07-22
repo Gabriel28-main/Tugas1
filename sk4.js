@@ -5,11 +5,10 @@ const stokYangTersedia = []
 for (let i = 0; i < stok.length; i++) {
     if (stok[i] > 0) {
         stokYangTersedia.push(stok[i])
-        console.log(stok[i])
     } else {
         stokYangHabis.push(stok[i])
-        console.log(stok[i])
     }
+    console.log(stok[i])
 }
 
 console.log(`barang yang habis: ${stokYangHabis.length}`)
